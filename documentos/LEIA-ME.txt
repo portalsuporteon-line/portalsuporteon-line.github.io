@@ -1,0 +1,7 @@
+DOCUMENTOS OFICIAIS DA G5
+
+Os PDFs nesta pasta são os arquivos originais enviados nesta conversa:
+- comprovante-cnpj.pdf
+- certidao-banco-central.pdf
+
+As imagens PNG são prévias renderizadas diretamente desses PDFs para exibição na página documentos.html. Para conferência legal, consulte sempre os PDFs originais e os mecanismos oficiais de validação indicados nos próprios documentos.
